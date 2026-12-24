@@ -33,7 +33,7 @@ SOCIAL_LINKS = (
     ("GitHub", "https://github.com/msaroufim"),
     ("X", "https://x.com/marksaroufim"),
     ("YouTube", "https://youtube.com/marksaroufim"),
-    ("Email", "mailto:marksaroufim@gmail.com"),
+    ("Substack", "https://marksaroufim.substack.com/"),
 )
 
 POST_FILENAME_RE = re.compile(r"^(\d{4})-(\d{1,2})-(\d{1,2})-(.+)\.md$")
@@ -111,6 +111,7 @@ BASE_TEMPLATE = """<!DOCTYPE html>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
   <link rel="shortcut icon" href="/assets/images/favicon.ico">
+  <script>(()=>{try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch{}})();</script>
   <link rel="stylesheet" href="/assets/css/main.css">
   {%- if has_code %}
   <link rel="stylesheet" href="/assets/css/syntax.css">
@@ -130,6 +131,10 @@ BASE_TEMPLATE = """<!DOCTYPE html>
         {%- for label, href in nav_links %}
         <a href="{{ href }}"{% if href == active_nav %} aria-current="page"{% endif %}>{{ label }}</a>
         {%- endfor %}
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
       </nav>
     </header>
     <main class="site-main">
@@ -144,6 +149,7 @@ BASE_TEMPLATE = """<!DOCTYPE html>
       </nav>
     </footer>
   </div>
+  <script>(()=>{const b=document.getElementById('theme-toggle');if(!b)return;b.addEventListener('click',()=>{const r=document.documentElement;const dark=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);const next=dark?'light':'dark';r.dataset.theme=next;try{localStorage.setItem('theme',next);}catch{}});})();</script>
 </body>
 </html>
 """

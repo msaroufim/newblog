@@ -2,7 +2,7 @@
 title: Home
 ---
 
-I'm Mark Saroufim — cofounder at [Core Automation](https://coreauto.com/), cofounder of [GPU MODE](https://discord.com/invite/gpumode), and [PyTorch](https://pytorch.org/) maintainer.
+I'm Mark Saroufim, cofounder at [Core Automation](https://coreauto.com/), cofounder of [GPU MODE](https://discord.com/invite/gpumode), and [PyTorch](https://pytorch.org/) maintainer.
 
 ## GPU Systems & PyTorch
 
