@@ -3,7 +3,7 @@ layout: default
 title: Portfolio
 ---
 
-Welcome habibi! I'm Mark Saroufim, I'm a cofounder at [Core Automation](https://coreauto.com/), [PyTorch](https://pytorch.org/) maintainer and cofounder of [GPU MODE](https://discord.com/invite/gpumode).
+I'm Mark Saroufim, I'm a cofounder at [Core Automation](https://coreauto.com/), [PyTorch](https://pytorch.org/) maintainer and cofounder of [GPU MODE](https://discord.com/invite/gpumode).
 
 ## Work on PyTorch
 

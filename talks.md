@@ -14,6 +14,7 @@ I have a bunch of talks on my own channel
 ## Selected Talks & Appearances
 
 ### Technical talks
+- [Linear Algebra for the Age of Research (PyTorchCon NA 2026 Keynote)](https://www.youtube.com/watch?v=PzTS9SaYRJI)
 - [PyTorch 2025 Keynote](https://youtu.be/XdORM2pkyH8?si=8UWRw556IRDdAiwg&t=1918)
 - [The State of Triton in OSS communities](https://youtu.be/dMGTUbCvdHk?si=oiXXUQtdgsW2fr_k)
 - [Hardware and Accelerators Panel](https://youtu.be/2QZ8Xd1rhXI?si=7qPW-oUblLLv-VjN)
