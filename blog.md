@@ -1,10 +1,9 @@
 ---
-layout: default
-title: Blog
+title: Writing
 permalink: /blog/
 ---
 
-I also write on [Medium](https://medium.com/@marksaroufim) and [Substack](http://marksaroufim.substack.com/) about machine learning, robotics, and software engineering.
+Notes and essays on GPU systems, PyTorch, mathematics, and software engineering. I also write on [Substack](https://marksaroufim.substack.com/) and [Medium](https://medium.com/@marksaroufim).
 
 ## Posts
 
@@ -27,3 +26,4 @@ I also write on [Medium](https://medium.com/@marksaroufim) and [Substack](http:/
 - [Probability without measure theory](/2015/02/14/probability-without-measure.html)
 - [Quantum Computers Can Simulate Classical Computers](/2015/02/14/quantum-computers-can-simulate-classical-computers.html)
 - [Why Sci-Fi might not be so good at predicting the future](/2014/11/15/scifi-and-predicting-the-future.html)
+

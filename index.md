@@ -1,28 +1,32 @@
 ---
-layout: default
-title: Portfolio
+title: Home
 ---
 
-I'm Mark Saroufim, I'm a cofounder at [Core Automation](https://coreauto.com/), [PyTorch](https://pytorch.org/) maintainer and cofounder of [GPU MODE](https://discord.com/invite/gpumode).
+I'm Mark Saroufim — cofounder at [Core Automation](https://coreauto.com/), cofounder of [GPU MODE](https://discord.com/invite/gpumode), and [PyTorch](https://pytorch.org/) maintainer.
 
-## Work on PyTorch
+## GPU Systems & PyTorch
 
-- [Project popcorn](https://gpu-mode.github.io/popcorn/)
-- [GPU MODE (fka CUDA MODE)](https://discord.com/invite/gpumode)
-- [torchao: PyTorch native quantization](https://github.com/pytorch/ao)
-- [NeurIPS Hacker Cup AI challenge](https://www.facebook.com/codingcompetitions/hacker-cup)
-- [The PyTorch fast series](https://pytorch.org/blog/accelerating-generative-ai-2/)
-- [NeurIPS LLM efficiency challenge](https://llm-efficiency-challenge.github.io/)
-- [mlperf Algorithmic efficiency](https://github.com/mlcommons/algorithmic-efficiency)
-- [Launch of PyTorch 2.0](https://pytorch.org/get-started/pytorch-2.0/)
-- [torchserve](https://github.com/pytorch/serve)
-- [torchX Ray Scheduler](https://github.com/pytorch/torchx)
-  
-## Before PyTorch days
+- [Project Popcorn](https://gpu-mode.github.io/popcorn/) — Open LLM training for CUDA & Triton kernels
+- [GPU MODE (fka CUDA MODE)](https://discord.com/invite/gpumode) — Community for learning GPU programming and shipping kernels
+- [torchao](https://github.com/pytorch/ao) — PyTorch-native quantization library
+- [The PyTorch Fast Series](https://pytorch.org/blog/accelerating-generative-ai-2/) — Native fast inference for LLMs, diffusion & vision
+- [Launch of PyTorch 2.0](https://pytorch.org/get-started/pytorch-2.0/) — Alpha readiness, compiled models & ASPLOS paper
+- [TorchServe](https://github.com/pytorch/serve) — Production PyTorch inference server
+- [TorchX Ray Scheduler](https://github.com/pytorch/torchx) — Notebook-to-cluster Ray job scheduling
 
-- [The Great Stagnation](https://marksaroufim.substack.com/p/machine-learning-the-great-stagnation)
-- [Graph Neural Networks for healthcare](https://towardsdatascience.com/predictions-and-hopes-for-graph-ml-in-2021-6af2121c3e3d)
-- [Local Updates](https://arxiv.org/abs/2012.03837)
-- [The Robot Overlord Manual](https://marksaroufim.medium.com/the-robot-overlord-manual-d4ee709155bc)
-- [yuri.ai: Game AI using RL](https://marksaroufim.medium.com/reinforcement-learning-a-declarative-paradigm-for-game-ai-41da1ee92cd9)
-- [High Dimensional Geometry](https://arxiv.org/abs/1507.03338)
+## Benchmarks & Competitions
+
+- [NeurIPS Hacker Cup AI Challenge](https://www.facebook.com/codingcompetitions/hacker-cup) — Opening Hacker Cup to AI for harder evals
+- [NeurIPS LLM Efficiency Challenge](https://llm-efficiency-challenge.github.io/) — Finetune an LLM in 1 day on 1 GPU
+- [MLPerf Algorithmic Efficiency](https://github.com/mlcommons/algorithmic-efficiency) — PyTorch baselines for optimizer benchmarking
+
+## Earlier Research & Writing
+
+- [The Great Stagnation](https://marksaroufim.substack.com/p/machine-learning-the-great-stagnation) — Essay on ML stagnation
+- [Local Updates](https://arxiv.org/abs/2012.03837) — Parallel deep network training on Graphcore IPUs
+- [Graph Neural Networks for Healthcare](https://towardsdatascience.com/predictions-and-hopes-for-graph-ml-in-2021-6af2121c3e3d) — 5× faster GNN runs
+- [The Robot Overlord Manual](https://marksaroufim.medium.com/the-robot-overlord-manual-d4ee709155bc) — Book on applied ML, RL & robotics
+- [yuri.ai](https://marksaroufim.medium.com/reinforcement-learning-a-declarative-paradigm-for-game-ai-41da1ee92cd9) — Declarative reinforcement learning for game AI
+- [High-Dimensional Geometry](https://arxiv.org/abs/1507.03338) — Accelerating nearest neighbor search
+
+

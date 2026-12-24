@@ -13,17 +13,17 @@ Fast forward 6 years and I can now tell you why I believe reversible computation
 
 To make this discussion more concrete let's take a simple python function \\(f(a)\\)
 
-{% highlight python %}
+```python
 def f(a):
     return a + 1
-{% endhighlight %}
+```
 
 This is the simplest kind of function we can invert (don't worry more interesting applications are coming next)
 
-{% highlight python %}
+```python
 def f_inverse(a):
     return a - 1
-{% endhighlight %}
+```
 
 
 If you've used any sort of functional programming language or have read up on real analysis then you'll recognize\\(f\\) as being reversible if there exists a function \\(f^{-1}\\) s.t \\(f \circ f^{-1} = 1\\)

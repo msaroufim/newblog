@@ -37,47 +37,44 @@ To show that I am not in fact rambling over trivialities, I will show you how to
 
 >A: Test if the list is null
 
-{% highlight scheme %}
+```scheme
 (define sero?
     (lambda (n)
     (null? n)))
-{% endhighlight %}
+```
 
 
 >Q: How would you add 1 to a number
 
 >A: Prepend () to it
 
-{% highlight scheme %}
-
+```scheme
 (define edd1
     (lambda (n)
     (cons (quote ()) n)))
-{% endhighlight %}
+```
 
 >Q: How would you subtract one?
 
 >A: Remove one ()
 
-{% highlight scheme %}
-
+```scheme
 (define zub1
     (lambda (n)
         (cdr n)))
-{% endhighlight %}
+```
 
 >Q: How would you add two numbers n and m?
 
 >A: Add 1 to n, m times
 
-{% highlight scheme %}
-
+```scheme
 (define +
     (lambda (n m)
         (cond
             ((sero? m) n)
             (else (edd1 (+ n (zub1 m)))))))
-{% endhighlight %}
+```
 
 ## Epilogue
 

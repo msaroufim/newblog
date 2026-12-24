@@ -1,9 +1,8 @@
 ---
-layout: default
-title: About
+title: Bookshelf
 ---
 
-Alphabetically sorted. My [goodreads account](https://www.goodreads.com/review/list/35150018-mark-saroufim?utf8=%E2%9C%93&shelf=%23ALL%23&per_page=50) might be more up to date
+Alphabetically sorted. My [Goodreads account](https://www.goodreads.com/review/list/35150018-mark-saroufim?utf8=%E2%9C%93&shelf=%23ALL%23&per_page=50) might be more up to date.
 
 * [Learn You a Haskell for Great Good!](https://www.goodreads.com/book/show/6593810-learn-you-a-haskell-for-great-good)
 * [1-Page Marketing Plan](https://www.goodreads.com/book/show/38911820-1-page-marketing-plan)

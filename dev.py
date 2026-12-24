@@ -25,8 +25,8 @@ WATCH_FILES = [
     ROOT / "blog.md",
     ROOT / "talks.md",
     ROOT / "bookshelf.md",
-    ROOT / "404.html",
-    ROOT / "README.md",
+    ROOT / "optimizer.html",
+    ROOT / "gpu-scheduling.html",
     ROOT / "pyproject.toml",
 ]
 POLL_INTERVAL_SECONDS = 1.0
